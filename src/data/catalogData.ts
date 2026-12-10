@@ -510,6 +510,21 @@ export const LOCAL_PRODUCTS: Product[] = [
     "updatedAt": "2026-11-26T15:10:00.000Z"
   },
   {
+    "id": "prod_1795000000007",
+    "name": "XINXA NISSURAL",
+    "category": "Rapés Sagrados",
+    "shortDescription": "Força, proteção e firmeza ancestral",
+    "fullDescription": "Força, proteção e firmeza ancestral.\n\nA força do Mapacho encontra a presença da cinza de Xinxa e das ervas Nissurais em um feitio de intensidade forte, marcado pela tradição e pela força dos conhecimentos ancestrais.\n\nUma composição de presença intensa, criada para momentos de recolhimento, conexão e fortalecimento espiritual. Sua identidade carrega a simbologia da proteção, do silêncio e da firmeza, convidando à presença e à reconexão com as raízes.\n\nCARACTERÍSTICAS E TRADIÇÃO\n\n* Intensidade: Forte\n* Base: Mapacho\n* Cinza: Xinxa\n* Complemento: Ervas Nissurais\n* Apresentação: 20g\n\nUma medicina de força e ancestralidade, para quem reconhece no silêncio um caminho de conexão.\n\nAGBÁRA — Ancestralidade Viva.",
+    "price": 50,
+    "imageUrl": "/assets/aistudio/XINXA_NISSURAL_cd3c7268.jpg",
+    "suggestedImagePath": "/images/products/produto-49.webp",
+    "status": "available",
+    "isActive": true,
+    "featured": false,
+    "createdAt": "2026-12-10T15:21:00.000Z",
+    "updatedAt": "2026-12-10T15:21:00.000Z"
+  },
+  {
     "id": "prod_1794706539468",
     "name": "Força Alta Picado Para Cachimbo",
     "category": "TABACO",
