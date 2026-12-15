@@ -1,119 +1,137 @@
 @import "tailwindcss";
 
+:root {
+  --color-preto-ancestral: #171713;
+  --color-verde-floresta: #174B2A;
+  --color-verde-folha: #77964A;
+  --color-vermelho-terroso: #A52B20;
+  --color-dourado-envelhecido: #D8BD83;
+  --color-areia-pergaminho: #F0E5C9;
+}
+
 @layer base {
-  :root {
-    color-scheme: dark;
-  }
-  
-  html {
-    scroll-behavior: smooth;
-    background-color: #050505;
-    overflow-x: hidden;
-    overflow-x: clip;
-  }
-  
   body {
-    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-    background-color: #050505;
-    color: #e5e7eb;
-    overflow-x: hidden;
-    overflow-x: clip;
+    background-color: var(--color-areia-pergaminho);
+    color: var(--color-preto-ancestral);
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
   }
 
-  h1, h2, h3, h4, h5, h6, .font-heading {
-    font-family: 'Outfit', 'Plus Jakarta Sans', sans-serif;
+  h1, h2, h3, h4, .font-heading {
+    font-family: 'Cinzel', serif;
+  }
+
+  .font-editorial {
+    font-family: 'Playfair Display', serif;
   }
 }
 
-/* Metallic gradient effect for titles */
-.text-metallic {
-  background: linear-gradient(180deg, #FFFFFF 0%, #E2E8F0 45%, #94A3B8 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+/* Textura suave de papel pergaminho / areia ancestral */
+.bg-parchment {
+  background-color: #F0E5C9;
+  background-image: radial-gradient(#D8BD83 0.65px, transparent 0.65px), radial-gradient(#77964A 0.45px, #F0E5C9 0.45px);
+  background-size: 26px 26px;
+  background-position: 0 0, 13px 13px;
 }
 
-.text-metallic-red {
-  background: linear-gradient(180deg, #FFFFFF 0%, #FCA5A5 30%, #EF4444 80%, #DC2626 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+.bg-parchment-clean {
+  background-color: #F0E5C9;
 }
 
-/* Precision laboratory grid overlay */
-.bg-lab-grid {
-  background-size: 32px 32px;
-  background-image: 
-    linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+.bg-parchment-light {
+  background-color: #F7F1E1;
 }
 
-.bg-radial-glow {
-  background: radial-gradient(circle at 50% 0%, rgba(220, 38, 38, 0.12) 0%, rgba(5, 5, 5, 0) 65%);
+.bg-parchment-card {
+  background-color: #FAF6ED;
 }
 
-/* Angular cut corner effect */
-.corner-cut {
-  clip-path: polygon(
-    0 0,
-    calc(100% - 10px) 0,
-    100% 10px,
-    100% 100%,
-    10px 100%,
-    0 calc(100% - 10px)
-  );
-}
-
-/* Custom scrollbars */
+/* Scrollbar com a paleta AGbára */
 ::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
+  width: 7px;
+  height: 7px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #0a0a0a;
+  background: #E8DCC0;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #27272a;
-  border-radius: 4px;
+  background: #174B2A;
+  border-radius: 9999px;
+  border: 1px solid #D8BD83;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #dc2626;
+  background: #77964A;
 }
 
-/* Império Pharma brand utilities */
-.text-metallic-gold {
-  background: linear-gradient(180deg, #FFFFFF 0%, #FEEBC8 20%, #F2B91E 65%, #C99720 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+/* Barra de rolagem horizontal discreta para filtros */
+.scrollbar-subtle {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(23, 75, 42, 0.4) rgba(216, 189, 131, 0.25);
 }
 
-.bg-gold-radial-glow {
-  background: radial-gradient(circle at 50% 0%, rgba(242, 185, 30, 0.14) 0%, rgba(11, 9, 6, 0) 65%);
+.scrollbar-subtle::-webkit-scrollbar {
+  height: 5px;
 }
 
-.bg-imperio-grid {
-  background-size: 32px 32px;
-  background-image: 
-    linear-gradient(to right, rgba(201, 151, 32, 0.04) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(201, 151, 32, 0.04) 1px, transparent 1px);
+.scrollbar-subtle::-webkit-scrollbar-track {
+  background: rgba(216, 189, 131, 0.25);
+  border-radius: 9999px;
 }
 
-/* Kronos Pharma brand utilities */
-.text-metallic-blue {
-  background: linear-gradient(180deg, #FFFFFF 0%, #DBEAFE 25%, #38BDF8 65%, #2563EB 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+.scrollbar-subtle::-webkit-scrollbar-thumb {
+  background: rgba(23, 75, 42, 0.4);
+  border-radius: 9999px;
+  border: none;
 }
 
-.bg-blue-radial-glow {
-  background: radial-gradient(circle at 50% 0%, rgba(0, 180, 255, 0.16) 0%, rgba(4, 8, 20, 0) 68%);
+.scrollbar-subtle::-webkit-scrollbar-thumb:hover {
+  background: rgba(23, 75, 42, 0.65);
 }
 
-.bg-kronos-grid {
-  background-size: 32px 32px;
-  background-image:
-    linear-gradient(to right, rgba(56, 189, 248, 0.05) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(56, 189, 248, 0.05) 1px, transparent 1px);
+/* Barra de rolagem horizontal discreta para fundos escuros (Admin) */
+.scrollbar-subtle-dark {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(216, 189, 131, 0.48) rgba(216, 189, 131, 0.14);
 }
 
+.scrollbar-subtle-dark::-webkit-scrollbar {
+  height: 4px;
+}
+
+.scrollbar-subtle-dark::-webkit-scrollbar-track {
+  background: rgba(216, 189, 131, 0.14);
+  border-radius: 9999px;
+}
+
+.scrollbar-subtle-dark::-webkit-scrollbar-thumb {
+  background: rgba(216, 189, 131, 0.48);
+  border-radius: 9999px;
+  border: none;
+}
+
+.scrollbar-subtle-dark::-webkit-scrollbar-thumb:hover {
+  background: rgba(216, 189, 131, 0.75);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.25s ease-out forwards;
+}
+
+/* Grafismo sutil de borda étnica / ancestral */
+.border-ethnic {
+  border-color: #D8BD83;
+  box-shadow: 0 1px 3px rgba(23, 23, 19, 0.08);
+}

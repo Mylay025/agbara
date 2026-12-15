@@ -525,6 +525,21 @@ export const LOCAL_PRODUCTS: Product[] = [
     "updatedAt": "2026-12-10T15:21:00.000Z"
   },
   {
+    "id": "prod_1795000000008",
+    "name": "TSUNU NISSURAL",
+    "category": "Rapés Sagrados",
+    "shortDescription": "Força, presença e conexão com a ancestralidade",
+    "fullDescription": "Força, presença e conexão com a ancestralidade.\n\nUm feitio de intensidade forte, onde a força do Mapacho se encontra com a cinza de Tsunu e a composição das ervas nissurais.\n\nUma medicina de presença marcante, que carrega em sua essência a força da floresta e a sabedoria dos saberes ancestrais. Seu caráter intenso convida à firmeza, ao recolhimento e à conexão com o momento presente.\n\nO Tsunu Nissural expressa uma força que pede presença. Um convite a silenciar o externo, firmar a intenção e abrir espaço para uma experiência de conexão e interiorização.\n\nCARACTERÍSTICAS E TRADIÇÃO\n\n* Composição: Mapacho, cinza de Tsunu e ervas nissurais.\n* Intensidade: Forte.\n* Apresentação: 20 g.\n\nESPECIFICAÇÕES DO PRODUTO\n\nUm feitio de força e identidade, inspirado na relação entre os elementos da floresta e os saberes que atravessam gerações.\n\nAGBÁRA — ANCESTRALIDADE VIVA\n\nFoco • Presença • Energia",
+    "price": 50,
+    "imageUrl": "/assets/aistudio/Change_product_name_to_Nissural_83c95bef_02e0ddf0.jpg",
+    "suggestedImagePath": "/images/products/produto-50.webp",
+    "status": "available",
+    "isActive": true,
+    "featured": false,
+    "createdAt": "2026-12-15T14:39:00.000Z",
+    "updatedAt": "2026-12-15T14:39:00.000Z"
+  },
+  {
     "id": "prod_1794706539468",
     "name": "Força Alta Picado Para Cachimbo",
     "category": "TABACO",
